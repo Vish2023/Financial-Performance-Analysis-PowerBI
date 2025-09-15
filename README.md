@@ -26,3 +26,5 @@ Power BI portfolio project analyzing financial data from Microsoft’s Financial
 3. Explore Sales mismatches and top segments.
 
 Part of my Power BI portfolio showcasing data cleaning, transformation and visualization skills.
+
+**Screenshot**: ![Dashboard Screenshot](Financial_Performance_Dashboard_Screenshot.png)
